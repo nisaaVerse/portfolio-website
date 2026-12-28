@@ -21,14 +21,14 @@ export default function Button ({
     className = "",
     onClick,
 }: ButtonProps ) {
-    const styles: string[] = ["p-2", "font-bold", "inline-flex", "items-center", "justify-center","gap-2", "cursor-pointer"]
+    const styles: string[] = ["p-2", "font-bold", "inline-flex", "items-center", "justify-center","gap-2", "cursor-pointer", "transition-transform", "duration-100", "ease-out", "hover:scale-105"]
 
     if (variant === "primary")
         styles.push("bg-porto-primary", "text-porto-neutral-200", "border-2", "border-porto-primary", "rounded-full"
     )
 
     if (variant === "secondary")
-        styles.push("bg-porto-neutral-200", "text-porto-primary", "border-2", "border-porto-primary", "rounded-full"
+        styles.push("bg-porto-neutral-200", "text-porto-primary", "border-2", "border-porto-primary", "rounded-full", "hover:text-porto-primary/90", "hover:text-border-porto-primary/90"
     )
 
     if (variant === "dark-green")

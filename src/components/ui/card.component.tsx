@@ -3,6 +3,7 @@ type CardProps ={
     bgColor?: "primary" | "secondary" | "tertiary" | "transparent";
     outlined?: "primary" | "secondary";
     shadow?: boolean;
+    hover?: boolean;
     className?: string;
 }
 
@@ -11,6 +12,7 @@ export default function Card ({
     bgColor= "secondary",
     outlined= "primary",
     shadow= true,
+    hover= false,
     className= "",
 }: CardProps ) {
     const styles: string[] = ["p-1", "rounded-xl"]
@@ -35,6 +37,9 @@ export default function Card ({
 
     if (shadow)
         styles.push("shadow-xl")
+
+    if (hover)
+        styles.push("hover:shadow-2xl bg-white transition-transform transform hover:-translate-y-2 active:translate-y-1")
 
     if (className)
         styles.push(className)

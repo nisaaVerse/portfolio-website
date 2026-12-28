@@ -2,6 +2,7 @@
 import { useRouter } from "next/navigation"
 import { TypeAnimation } from 'react-type-animation';
 import { BiArrowToBottom } from "react-icons/bi";
+import { FaArrowRight } from "react-icons/fa";
 import Button from '@/components/ui/button.component';
 
 export default function Hero() {

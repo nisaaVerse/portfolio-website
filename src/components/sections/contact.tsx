@@ -106,24 +106,44 @@ export default function Contact() {
                                 />
                             </div>
                             <div className="flex flex-row gap-5">
-                                <IconWrapper
-                                    bgColor="green"
-                                    variant="circle"
+                                <a href="https://github.com/nisaaVerse"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="GitHub"
                                 >
-                                    <FaGithub size={20} className="text-porto-secondary"/>
-                                </IconWrapper>
-                                <IconWrapper
-                                    bgColor="green"
-                                    variant="circle"
+                                    <IconWrapper
+                                        bgColor="green"
+                                        variant="circle"
+                                    >
+                                        <FaGithub size={20} className="text-porto-secondary"/>
+                                    </IconWrapper>
+                                </a>
+                                <a
+                                    href="https://www.linkedin.com/in/femilia-zahrotun-nisa-148911257/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="LinkedIn"
                                 >
-                                    <FaLinkedin size={20} className="text-porto-secondary"/>
-                                </IconWrapper>
-                                <IconWrapper
-                                    bgColor="green"
-                                    variant="circle"
+                                    <IconWrapper
+                                        bgColor="green"
+                                        variant="circle"
+                                    >
+                                        <FaLinkedin size={20} className="text-porto-secondary"/>
+                                    </IconWrapper>
+                                </a>
+                                <a
+                                    href="https://www.instagram.com/zahr_nisaa/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Instagram"
                                 >
-                                    <LuInstagram size={20} strokeWidth={2.5} className="text-porto-secondary"/>
-                                </IconWrapper>
+                                    <IconWrapper
+                                        bgColor="green"
+                                        variant="circle"
+                                    >
+                                        <LuInstagram size={20} strokeWidth={2.5} className="text-porto-secondary"/>
+                                    </IconWrapper>
+                                </a>
                             </div>
                         </div>
                     </div>

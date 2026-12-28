@@ -39,14 +39,17 @@ export default function ProjectCard({
         <Card
             bgColor="secondary"
             outlined="secondary"
+            hover
             className="w-full md:flex-1 md:min-w-10"
         >
             <div className="flex flex-col gap-2 p-2">
-                <img
-                    src={image}
-                    alt="title"
-                    className="max-w-100 max-h-40 rounded-lg"
-                />
+                <div className="max-w-100 max-h-40 rounded-lg cursor-pointer transition-transform duration-100 ease-in overflow-hidden">
+                    <img
+                        src={image}
+                        alt="title"
+                        className="w-full object-cover transition-transform duration-300 hover:scale-105"
+                    />
+                </div>
                 <h2 className="text-xl">
                     {title}
                 </h2>

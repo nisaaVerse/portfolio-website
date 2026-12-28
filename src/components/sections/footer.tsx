@@ -1,5 +1,4 @@
-import { LuMail, LuInstagram } from "react-icons/lu";
-import { CiLocationOn } from "react-icons/ci";
+import { LuInstagram } from "react-icons/lu";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import IconWrapper from "../ui/icon-wrapper.component";
 
@@ -18,58 +17,81 @@ export default function Footer() {
                     </p>
 
                     <div className="flex flex-row gap-5">
-                        <IconWrapper
-                            bgColor="green"
-                            variant="circle"
+                        <a href="https://github.com/nisaaVerse"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="GitHub"
                         >
-                            <FaGithub size={20} className="text-porto-secondary"/>
-                        </IconWrapper>
-                        <IconWrapper
-                            bgColor="green"
-                            variant="circle"
+                            <IconWrapper
+                                bgColor="green"
+                                variant="circle"
+                                className="transition-transform duration-150 hover:scale-120"
+                            >
+                                <FaGithub size={20} className="text-porto-secondary"/>
+                            </IconWrapper>
+                        </a>
+                        <a
+                            href="https://www.linkedin.com/in/femilia-zahrotun-nisa-148911257/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
                         >
-                            <FaLinkedin size={20} className="text-porto-secondary"/>
-                        </IconWrapper>
-                        <IconWrapper
-                            bgColor="green"
-                            variant="circle"
+                            <IconWrapper
+                                bgColor="green"
+                                variant="circle"
+                                className="transition-transform duration-150 hover:scale-120"
+                            >
+                                <FaLinkedin size={20} className="text-porto-secondary"/>
+                            </IconWrapper>
+                        </a>
+                        <a
+                            href="https://www.instagram.com/zahr_nisaa/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
                         >
-                            <LuInstagram size={20} strokeWidth={2.5} className="text-porto-secondary"/>
-                        </IconWrapper>
+                            <IconWrapper
+                                bgColor="green"
+                                variant="circle"
+                                className="transition-transform duration-150 hover:scale-120"
+                            >
+                                <LuInstagram size={20} strokeWidth={2.5} className="text-porto-secondary"/>
+                            </IconWrapper>
+                        </a>
                     </div>
                 </div>
 
                 <div>
                     <ul className="flex flex-col items-start gap-1 pt-3 text-center">
-                        <li>
+                        <li className="transition-transform duration-150 hover:scale-105">
                             <a href="#hero">
                                 <p className="text-porto-secondary font-semibold pointer-events-none" >
                                     Home
                                 </p>
                             </a>
                         </li>
-                        <li>
+                        <li className="transition-transform duration-150 hover:scale-105">
                             <a href="#skill">
                                 <p className="text-porto-secondary font-semibold pointer-events-none">
                                     Skill
                                 </p>
                             </a>
                         </li>
-                        <li>
+                        <li className="transition-transform duration-150 hover:scale-105">
                             <a href="#project">
                                 <p className="text-porto-secondary font-semibold pointer-events-none">
                                     Project
                                 </p>
                             </a>
                         </li>
-                        <li>
+                        <li className="transition-transform duration-150 hover:scale-105">
                             <a href="#learning-journey">
                                 <p className="text-porto-secondary font-semibold pointer-events-none">
                                     Learning Journey
                                 </p>
                             </a>
                         </li>
-                        <li>
+                        <li className="transition-transform duration-150 hover:scale-105">
                             <a href="#contact">
                                 <p className="text-porto-secondary font-semibold pointer-events-none">
                                     Contact

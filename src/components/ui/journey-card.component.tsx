@@ -23,6 +23,7 @@ export default function JurneyCard({
             bgColor="tertiary"
             outlined="secondary"
             className="px-2"
+            hover
         >
             <div className="flex items-center py-2 gap-3">
                 <div className="shrink-0 h-15 w-15 items-start rounded-full bg-porto-neutral-100 border border-porto-neutral-300 overflow-hidden">
